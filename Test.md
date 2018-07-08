@@ -1,1 +1,0 @@
-<iframe src="http://metal-juse.github.io/wiki/juse/model/value"/>
